@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1781827746 source:d:\proyecto_final\main.cpp
+	<iostream>
+	"funciones.h"
+
+1781828756 source:d:\proyecto_final\funciones.cpp
+	<iostream>
+	"funciones.h"
+
+1781828730 d:\proyecto_final\funciones.h
+	<string>
+
